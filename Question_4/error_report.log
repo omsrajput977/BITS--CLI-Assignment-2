@@ -1,0 +1,4 @@
+[2026-07-24 23:10:48] ERROR [Payment] Credit card gateway timeout for transaction #84920.
+[2026-07-24 23:10:50] ERROR [Database] Failed to acquire row lock on table 'orders' (Deadlock detected).
+[2026-07-24 23:10:51] ERROR [System] Memory allocation failure in worker thread #4 (OOM).
+[2026-07-24 23:10:52] ERROR [API] 500 Internal Server Error - NullPointerException in OrderController.java:142

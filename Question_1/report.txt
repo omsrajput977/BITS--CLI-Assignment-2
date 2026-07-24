@@ -1,0 +1,20 @@
+==================================================
+  University Assignment Duplicate & Backup Log
+  Execution Timestamp: 2026-07-24 23:07:44
+==================================================
+[INFO] Processing submission files from: ./submissions
+[UNIQUE] File 'student4_lab1.c' backed up to './backup/'.
+[DUPLICATE] File 'student2_lab1.c' is a duplicate of 'student4_lab1.c'.
+[UNIQUE] File 'student5_lab1.c' backed up to './backup/'.
+[UNIQUE] File 'student3_lab1.c' backed up to './backup/'.
+[DUPLICATE] File 'student1_lab1.c' is a duplicate of 'student4_lab1.c'.
+--------------------------------------------------
+                  SUMMARY REPORT                  
+--------------------------------------------------
+Total Files Processed : 5
+Total Duplicate Files : 2
+Total Unique Backed Up: 3
+--------------------------------------------------
+Backup Location       : ./backup
+Error Log Location    : ./error.log
+==================================================

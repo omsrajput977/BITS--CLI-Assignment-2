@@ -1,0 +1,10 @@
+[2026-07-24 23:10:47] INFO [Auth] User alice_23 logged in successfully.
+[2026-07-24 23:10:48] DEBUG [DB] Connection pool initialized with 10 active sockets.
+[2026-07-24 23:10:48] ERROR [Payment] Credit card gateway timeout for transaction #84920.
+[2026-07-24 23:10:49] INFO [HTTP] GET /api/v1/products - 200 OK (14ms)
+[2026-07-24 23:10:49] WARN [Disk] Disk space usage on /var/log exceeded 82% threshold.
+[2026-07-24 23:10:50] ERROR [Database] Failed to acquire row lock on table 'orders' (Deadlock detected).
+[2026-07-24 23:10:50] INFO [Auth] User bob_admin updated security profile.
+[2026-07-24 23:10:51] ERROR [System] Memory allocation failure in worker thread #4 (OOM).
+[2026-07-24 23:10:51] DEBUG [Cache] Cache hit ratio: 94.2% on Redis cluster.
+[2026-07-24 23:10:52] ERROR [API] 500 Internal Server Error - NullPointerException in OrderController.java:142
